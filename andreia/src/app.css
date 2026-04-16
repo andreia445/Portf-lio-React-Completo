@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cor-primaria: #0d47a1;
+  --cor-secundaria: #1e88e5;
+  --cor-fundo: #f5f7fa;
+  --cor-texto: #1a1a1a;
+  --cor-texto-claro: #666;
+  --cor-branco: #ffffff;
+  --cor-cinza: #e0e0e0;
+  --transicao: all 0.3s ease-in-out;
+  --sombra: 0 10px 30px rgba(0, 0, 0, 0.1);
+  --sombra-hover: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+.app {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Espaçamento padrão */
+section {
+  padding: 80px 20px;
+}
+
+/* Responsivo para tablets */
+@media (max-width: 768px) {
+  section {
+    padding: 60px 15px;
+  }
+}
+
+/* Responsivo para celular */
+@media (max-width: 480px) {
+  section {
+    padding: 40px 15px;
+  }
+}
